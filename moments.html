@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAMPIRE | MOMENTS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>VAMPIRE</h1>
+    <p>MY BEST GAMING MOMENTS</p>
+
+    <h2>MOMENTS</h2>
+
+    <div class="moments-gallery">
+
+    <img src="moments/moment1.jpg" alt="Moment 1" onclick="openImage(this.src)">
+
+    <img src="moments/moment2.jpg" alt="Moment 2" onclick="openImage(this.src)">
+
+    <img src="moments/moment3.jpg" alt="Moment 3" onclick="openImage(this.src)">
+
+    <img src="moments/moment4.jpg" alt="Moment 4" onclick="openImage(this.src)">
+
+    <img src="moments/moment5.jpg" alt="Moment 5" onclick="openImage(this.src)">
+
+    <img src="moments/moment6.jpg" alt="Moment 6" onclick="openImage(this.src)">
+
+</div>
+
+<a href="index.html">BACK TO HOME</a>
+<div id="imageViewer" class="image-viewer" onclick="closeImage()">
+    <span class="close-viewer">&times;</span>
+    <img id="largeImage" src="" alt="Large Moment">
+</div>
+<script>
+function openImage(src) {
+    document.getElementById("largeImage").src = src;
+    document.getElementById("imageViewer").style.display = "flex";
+}
+
+function closeImage() {
+    document.getElementById("imageViewer").style.display = "none";
+}
+</script>
+</body>
+</html>

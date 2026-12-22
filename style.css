@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at center, #250008 0%, #0b0002 45%, #050505 100%);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #e00028;
+    font-size: 85px;
+    letter-spacing: 14px;
+    margin-top: 180px;
+    text-shadow:
+        0 0 10px #e00028,
+        0 0 30px #a00020,
+        0 0 60px #700015;
+}
+
+p {
+    color: #c5aeb2;
+    font-size: 18px;
+    letter-spacing: 6px;
+    margin-top: 25px;
+}
+/* منوی اصلی VAMPIRE */
+
+nav {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #d71935;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 3px;
+    padding: 14px 22px;
+    border: 1px solid #700015;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #a00020;
+    box-shadow: 0 0 20px #d71935;
+}nav a {
+    color: #b56cff !important;
+    text-decoration: none !important;
+    border: 1px solid #6b21a8;
+    padding: 14px 22px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white !important;
+    background: #5b168a;
+    box-shadow: 0 0 20px #b56cff;
+}/* صفحه GAMING */
+
+h2 {
+    color: #e00028;
+    font-size: 45px;
+    letter-spacing: 8px;
+    margin-top: 70px;
+    text-shadow: 0 0 20px #e00028;
+}
+
+body > a {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 14px 25px;
+    color: #e00028;
+    border: 1px solid #a00020;
+    text-decoration: none;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+body > a:hover {
+    background: #a00020;
+    color: white;
+    box-shadow: 0 0 20px #e00028;
+}/* کارت پروفایل گیمر */
+
+.player-card {
+    width: 350px;
+    margin: 45px auto;
+    padding: 35px 20px;
+    background: linear-gradient(145deg, #180006, #080808);
+    border: 1px solid #a00020;
+    box-shadow: 0 0 25px #500010;
+    border-radius: 12px;
+}
+
+.player-card h3 {
+    color: #e00028;
+    font-size: 38px;
+    letter-spacing: 6px;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #e00028;
+}
+
+.player-card p {
+    color: #c5aeb2;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.player-id {
+    color: white;
+    background: #30000a;
+    border: 1px solid #700015;
+    padding: 12px;
+    margin-top: 25px;
+    letter-spacing: 3px;
+}/* عکس پروفایل VAMPIRE */
+
+.avatar {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #e00028;
+    box-shadow: 0 0 15px #e00028, 0 0 30px #700015;
+    margin-bottom: 20px;
+}.song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.song-list button {
+    background: #100005;
+    color: #e00028;
+    border: 1px solid #700015;
+    padding: 14px;
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.song-list button:hover {
+    background: #a00020;
+    color: white;
+    box-shadow: 0 0 18px #e00028;
+}.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 220px;
+    padding: 20px;
+    color: #b56cff;
+    background: linear-gradient(145deg, #180026, #080808);
+    border: 1px solid #6b21a8;
+    border-radius: 8px;
+    text-decoration: none;
+    letter-spacing: 4px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #5b168a;
+    color: white;
+    box-shadow: 0 0 25px #b56cff;
+}.final-quote {
+    margin: auto auto 40px;
+    max-width: 850px;
+    padding: 35px 25px;
+    color: #ff0033 !important;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 2;
+    letter-spacing: 3px;
+    border: 2px solid #ff0033;
+    box-shadow: 0 0 25px #ff0033;
+    background: rgba(20, 0, 5, 0.8);
+    text-shadow: 0 0 15px #ff0033;
+}
+.home-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.home-page .final-quote {
+    margin: auto auto 40px;
+}.moments-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 20px;
+}
+
+.moments-gallery img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border: 2px solid #8a2be2;
+    border-radius: 12px;
+    box-shadow: 0 0 18px #6b21a8;
+    transition: 0.3s;
+}
+
+.moments-gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px #b56cff;
+}.image-viewer {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-viewer img {
+    max-width: 90%;
+    max-height: 85%;
+    object-fit: contain;
+    border: 2px solid #a855f7;
+    box-shadow: 0 0 30px #a855f7;
+}
+
+.close-viewer {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #a855f7;
+    font-size: 45px;
+    cursor: pointer;
+}.moments-gallery img {
+    transition: 0.35s ease;
+    cursor: pointer;
+}
+
+.moments-gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 25px #a855f7;
+    border-color: #a855f7;
+}@keyframes vampireFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body > * {
+    animation: vampireFade 1s ease both;
+}

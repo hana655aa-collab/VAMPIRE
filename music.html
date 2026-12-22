@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAMPIRE | MUSIC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>VAMPIRE</h1>
+    <p>THE MUSIC WORLD</p>
+
+    <div class="music-player">
+        <h2>NOW PLAYING</h2>
+
+        <div class="song-name" id="songName">Tataloo</div>
+
+<audio id="audioPlayer" controls>
+    <source src="songs/Tataloo.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+<div class="song-list">
+    <button onclick="playSong('Tataloo.mp3', 'Tataloo')">
+        TATALOO
+    </button>
+
+    <button onclick="playSong('Tataloo2.mp3', 'Tataloo 2')">
+        TATALOO 2
+    </button>
+</div>
+
+<script>
+function playSong(file, name) {
+    const player = document.getElementById("audioPlayer");
+    player.src = "songs/" + file;
+    document.getElementById("songName").textContent = name;
+    player.play();
+}
+</script>
+    </div>
+
+    <a href="index.html">BACK TO HOME</a>
+
+</body>
+</html>
